@@ -1,0 +1,34 @@
+Eirik Nordmann
+Tlf: 123 45 678
+E-post: eirik.nordmann@email.com
+LinkedIn: linkedin.com/in/eiriknordmann
+GitHub: github.com/eiriknord
+
+Utdanning
+Bachelor i Informatikk: Programvareutvikling
+Universitetet i Oslo
+2022 - 2025 (forventet ferdig)
+- Spesialisering i applikasjonsutvikling og algoritmer.
+- Fullførte relevante kurs i datastrukturer, webutvikling og databaser.
+
+Erfaring
+Sommer-intern, Utvikler
+Tech Solutions AS, Oslo
+Juni 2024 - August 2024
+- Jobbet med backend-teamet på en ny kundeportal.
+- Hjalp til med å skrive API-endepunkter.
+- Fikset noen bugs i systemet.
+
+Prosjekter
+Personlig prosjekt: "Oppskrifts-planlegger"
+- En webapplikasjon for å lagre og organisere oppskrifter.
+- Bygget med Python og Flask.
+- Bruker en SQLite-database.
+- Koden er tilgjengelig på min GitHub.
+
+Ferdigheter
+- Programmeringsspråk: Python, Java, JavaScript
+- Web-rammeverk: Flask
+- Databaser: SQLite, litt erfaring med PostgreSQL
+- Verktøy: Git, Docker
+- Språk: Norsk (morsmål), Engelsk (flytende)

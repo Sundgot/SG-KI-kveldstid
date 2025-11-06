@@ -1,0 +1,26 @@
+Stilling: Graduate Software Developer
+Selskap: Innovatec AS, Oslo
+
+Om oss:
+Innovatec AS er et ledende teknologiselskap som bygger skybaserte løsninger for logistikkbransjen. Vi ser etter en nyutdannet og motivert programvareutvikler til å bli med i vårt voksende team. Du vil jobbe i et smidig miljø og bidra til utviklingen av våre kjerneprodukter.
+
+Ansvarsområder:
+- Designe, utvikle og vedlikeholde robust og skalerbar kode for våre backend-tjenester.
+- Samarbeide med produkteiere og designere for å oversette krav til tekniske løsninger.
+- Skrive enhetstester og integrasjonstester for å sikre høy kvalitet.
+- Delta i kodevurderinger for å opprettholde kodekvalitet og dele kunnskap.
+- Feilsøke og løse problemer i produksjonsmiljøer.
+
+Krav til søker (Must-haves):
+- Bachelor- eller Mastergrad i Informatikk eller relatert felt.
+- Solid kunnskap i Python.
+- Erfaring med minst ett moderne web-rammeverk (f.eks. Django, Flask, FastAPI).
+- Kjennskap til relasjonsdatabaser som PostgreSQL eller MySQL.
+- God forståelse for Git og versjonskontroll.
+- Evne til å jobbe selvstendig og i team.
+
+Ønskede kvalifikasjoner (Nice-to-haves):
+- Erfaring med skyplattformer (AWS, Azure, Google Cloud).
+- Kjennskap til Docker og container-teknologi.
+- Erfaring med CI/CD-verktøy (f.eks. Jenkins, GitLab CI).
+- Interesse for frontend-utvikling (React, Vue.js).
